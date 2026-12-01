@@ -6,11 +6,11 @@ Deliver five small, independently testable Python course labs using only the ass
 
 ## Phases
 
-- [ ] **Phase 1: Regression Data Contract (R41-T051)** - Validate regression rows and report every failure.
-- [ ] **Phase 2: Split Manifest (R41-T052)** - Define exact deterministic splits and reject leakage.
-- [ ] **Phase 3: Regression Baseline (R41-T053)** - Fit a training-mean baseline and evaluate held-out rows.
-- [ ] **Phase 4: Preprocessing and Clustering (R41-T055)** - Reuse training-fitted scaling and verify fixed-centroid assignments.
-- [ ] **Phase 5: Evaluation Metrics (R41-T054)** - Define binary precision/recall and regression MAE behavior.
+- [x] **Phase 1: Regression Data Contract (R41-T051)** - Validate regression rows and report every failure.
+- [x] **Phase 2: Split Manifest (R41-T052)** - Define exact deterministic splits and reject leakage.
+- [x] **Phase 3: Regression Baseline (R41-T053)** - Fit a training-mean baseline and evaluate held-out rows.
+- [x] **Phase 4: Preprocessing and Clustering (R41-T055)** - Reuse training-fitted scaling and verify fixed-centroid assignments.
+- [x] **Phase 5: Evaluation Metrics (R41-T054)** - Define binary precision/recall and regression MAE behavior.
 
 ## Phase Details
 
@@ -25,7 +25,7 @@ Deliver five small, independently testable Python course labs using only the ass
 **Plans**: 1 plan
 
 Plans:
-- [ ] 01-01: Implement and verify the regression schema validator
+- [x] 01-01: Implement and verify the regression schema validator
 
 ### Phase 2: Split Manifest
 **Goal**: Produce a stable exact split manifest and reject ID, group, user, or time leakage.
@@ -38,7 +38,7 @@ Plans:
 **Plans**: 1 plan
 
 Plans:
-- [ ] 02-01: Implement and verify deterministic split manifests
+- [x] 02-01: Implement and verify deterministic split manifests
 
 ### Phase 3: Regression Baseline
 **Goal**: Fit an honest constant regression baseline from training targets and score held-out fixture rows.
@@ -51,7 +51,7 @@ Plans:
 **Plans**: 1 plan
 
 Plans:
-- [ ] 03-01: Implement and verify the training-mean baseline
+- [x] 03-01: Implement and verify the training-mean baseline
 
 ### Phase 4: Preprocessing and Clustering
 **Goal**: Fit and retain a training-only scaler, transform held-out points without refitting, and confirm fixed-centroid assignments.
@@ -65,7 +65,7 @@ Plans:
 **Plans**: 1 plan
 
 Plans:
-- [ ] 04-01: Implement and verify fitted preprocessing and centroid assignment
+- [x] 04-01: Implement and verify fitted preprocessing and centroid assignment
 
 ### Phase 5: Evaluation Metrics
 **Goal**: Implement and verify explicit binary classification and regression metrics for fictional pipeline data.
@@ -79,14 +79,14 @@ Plans:
 **Plans**: 1 plan
 
 Plans:
-- [ ] 05-01: Implement and verify the evaluation metrics
+- [x] 05-01: Implement and verify the evaluation metrics
 
 ## Progress
 
 | Phase | Plans Complete | Status | Completed |
 |-------|----------------|--------|-----------|
-| 1. Regression Data Contract | 0/1 | In progress | - |
-| 2. Split Manifest | 0/1 | Not started | - |
-| 3. Regression Baseline | 0/1 | Not started | - |
-| 4. Preprocessing and Clustering | 0/1 | Not started | - |
-| 5. Evaluation Metrics | 0/1 | Not started | - |
+| 1. Regression Data Contract | 1/1 | Complete | 2026-12-01 |
+| 2. Split Manifest | 1/1 | Complete | 2026-12-01 |
+| 3. Regression Baseline | 1/1 | Complete | 2026-12-01 |
+| 4. Preprocessing and Clustering | 1/1 | Complete | 2026-12-01 |
+| 5. Evaluation Metrics | 1/1 | Complete | 2026-12-01 |
