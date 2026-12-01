@@ -12,15 +12,16 @@ Every lab must make its data contract and limitations explicit, and be reproduci
 
 ### Validated
 
-(None yet — initial implementation is in progress.)
+- ✓ R41-T051 regression schema validation and non-dropping error reports — Phase 1
+- ✓ R41-T052 deterministic split manifest with ID/group/user/time leakage checks — Phase 2
+- ✓ R41-T053 training-mean regression baseline and held-out evaluation — Phase 3
+- ✓ R41-T055 training-fitted preprocessing and fixed-centroid clustering — Phase 4
+- ✓ R41-T054 explicit binary metrics, zero-denominator behavior, and regression MAE — Phase 5
+- ✓ Per-lab offline checks and recorded inputs, results, and tool versions — Phases 1–5
 
 ### Active
 
-- [ ] R41-T051: Validate regression records without silently dropping invalid rows.
-- [ ] R41-T052: Produce and validate a deterministic, leakage-safe split manifest.
-- [ ] R41-T053: Fit and evaluate a regression training-mean baseline using only training targets.
-- [ ] R41-T055: Retain preprocessing parameters fitted on training data and apply fixed-centroid clustering.
-- [ ] R41-T054: Implement explicit classification and regression metrics with defined zero-denominator behavior.
+(None — all scoped v1 requirements are implemented and verified.)
 
 ### Out of Scope
 
@@ -45,14 +46,14 @@ Every lab must make its data contract and limitations explicit, and be reproduci
 
 | Decision | Rationale | Outcome |
 |----------|-----------|---------|
-| Keep the private copy scoped to the upstream docs and five assigned labs | The upstream repository is large; a full copy was not requested | — Pending |
-| Use the exact synthetic fixtures and explicitly avoid real-world performance claims | The tasks define synthetic test data, not real dataset access | — Pending |
-| Maintain one independently testable folder and commit per lab | Makes each assigned task reviewable in isolation | — Pending |
-| Do not open an upstream pull request | The work is requested on the user's private standalone copy | — Pending |
+| Keep the private copy scoped to the upstream docs and five assigned labs | The upstream repository is large; a full copy was not requested | ✓ Good |
+| Use the exact synthetic fixtures and explicitly avoid real-world performance claims | The tasks define synthetic test data, not real dataset access | ✓ Good |
+| Maintain one independently testable folder and commit per lab | Makes each assigned task reviewable in isolation | ✓ Good |
+| Do not open an upstream pull request | The work is requested on the user's private standalone copy | ✓ Good |
 
 ## Evolution
 
 Review requirements, decisions, scope, and project description at phase transitions and milestone boundaries. Mark a requirement validated only after its implementation and recorded checks pass.
 
 ---
-*Last updated: 2026-12-01 after project initialization*
+*Last updated: 2026-12-01 after completion of all five lab phases*
