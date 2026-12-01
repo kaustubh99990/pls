@@ -1,0 +1,58 @@
+# ML-CaPsule Scoped Course Labs
+
+## What This Is
+
+This private, standalone copy of ML-CaPsule contains five small Python labs for data contracts, leakage-safe splits, an honest regression baseline, fitted preprocessing, and evaluation metrics. Each lab uses only its assigned deterministic synthetic fixture and can be reviewed and tested independently.
+
+## Core Value
+
+Every lab must make its data contract and limitations explicit, and be reproducible offline with CPU-only standard-library tests.
+
+## Requirements
+
+### Validated
+
+(None yet — initial implementation is in progress.)
+
+### Active
+
+- [ ] R41-T051: Validate regression records without silently dropping invalid rows.
+- [ ] R41-T052: Produce and validate a deterministic, leakage-safe split manifest.
+- [ ] R41-T053: Fit and evaluate a regression training-mean baseline using only training targets.
+- [ ] R41-T055: Retain preprocessing parameters fitted on training data and apply fixed-centroid clustering.
+- [ ] R41-T054: Implement explicit classification and regression metrics with defined zero-denominator behavior.
+
+### Out of Scope
+
+- Reproducing the named real-world projects or claiming real-dataset performance — the assigned fixtures are synthetic pipeline tests.
+- Downloading datasets, training production models, or adding third-party dependencies — offline, CPU-only standard-library behavior is sufficient.
+- Modifying or submitting changes to the upstream repository — work stays in the private standalone copy and is not submitted as a PR.
+
+## Context
+
+- Private repository: `kaustubh99990/ML-CaPsule`; upstream source: `s-and-ai-ru-2/ML-CaPsule`.
+- The upstream README and contribution guide are retained as source guidance. The scoped labs intentionally use focused Python modules and `unittest` rather than the upstream preference for notebooks, because each assignment requires deterministic executable checks.
+- The task definitions and exact fixture requirements are recorded in `.planning/REQUIREMENTS.md`.
+
+## Constraints
+
+- **Data**: Use only the literal synthetic fixtures and split IDs specified for each task.
+- **Runtime**: Python 3, offline, CPU-only; use the standard library unless a dependency is essential.
+- **Verification**: Each lab must run independently with its prescribed `unittest discover` command and record evidence under `work/R41-T05XX/`.
+- **Reviewability**: Keep each lab in its own folder and create a separate commit per lab.
+
+## Key Decisions
+
+| Decision | Rationale | Outcome |
+|----------|-----------|---------|
+| Keep the private copy scoped to the upstream docs and five assigned labs | The upstream repository is large; a full copy was not requested | — Pending |
+| Use the exact synthetic fixtures and explicitly avoid real-world performance claims | The tasks define synthetic test data, not real dataset access | — Pending |
+| Maintain one independently testable folder and commit per lab | Makes each assigned task reviewable in isolation | — Pending |
+| Do not open an upstream pull request | The work is requested on the user's private standalone copy | — Pending |
+
+## Evolution
+
+Review requirements, decisions, scope, and project description at phase transitions and milestone boundaries. Mark a requirement validated only after its implementation and recorded checks pass.
+
+---
+*Last updated: 2026-12-01 after project initialization*
